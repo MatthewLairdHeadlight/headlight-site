@@ -437,3 +437,26 @@ html[data-theme="dark"] .article-prose h2 {
     padding: var(--space-8) var(--space-5);
   }
 }
+
+/* Article CTA contrast correction */
+.article-prose .article-cta .article-cta__heading {
+  color: #ffffff;
+}
+
+.article-prose .article-cta .article-cta__body {
+  color: #ffffff;
+}
+
+.article-prose .article-cta a.btn--primary {
+  color: #0a1628;
+  background: #2dd4bf;
+  text-decoration: none;
+}
+
+.article-prose .article-cta a.btn--primary:hover,
+.article-prose .article-cta a.btn--primary:focus-visible {
+  color: #0a1628;
+  background: #2dd4bf;
+}
+
+
