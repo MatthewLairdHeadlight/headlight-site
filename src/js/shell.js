@@ -2,8 +2,6 @@
  * Shared HTML fragments injected into pages via JS.
  * Keeps header/footer DRY across multi-page Vite builds.
  */
-import { initCharmbot } from './charmbot.js';
-
 const baseUrl = import.meta.env.BASE_URL;
 const THEME_STORAGE_KEY = 'theme';
 
@@ -66,7 +64,7 @@ export const siteFooter = /* html */`
           Compassionate, evidence-based psychiatric care<br>
           in Phoenix, Arizona &amp; Portland, Oregon.
         </p>
-        <p style="font-size:var(--text-sm); color:rgba(255,255,255,.55)">
+        <p style="font-size:var(--text-sm); color:rgba(255,255,255,.75)">
           Matthew Laird, PMHNP-BC<br>
           Board Certified Psychiatric Nurse Practitioner
         </p>
@@ -89,26 +87,26 @@ export const siteFooter = /* html */`
       </div>
       <div>
         <p class="site-footer__heading">Phoenix, AZ Office</p>
-        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.55);line-height:1.6;margin-bottom:var(--space-2)">
+        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.75);line-height:1.6;margin-bottom:var(--space-2)">
           Headlight Mental Healthcare, PLLC<br>
           2 N Central Ave, Suite 1800<br>
           Phoenix, AZ 85004
         </p>
         <a href="tel:+14806187023">480-618-7023</a>
-        <span style="display:block;font-size:var(--text-xs);color:rgba(255,255,255,.4)">Fax: (480) 781-4866</span>
+        <span style="display:block;font-size:var(--text-xs);color:rgba(255,255,255,.75)">Fax: (480) 781-4866</span>
         <a href="mailto:welcome@headlightmentalhealthcare.com">welcome@headlightmentalhealthcare.com</a>
       </div>
       <div>
         <p class="site-footer__heading">Portland, OR Office</p>
-        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.55);line-height:1.6;margin-bottom:var(--space-2)">
+        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.75);line-height:1.6;margin-bottom:var(--space-2)">
           Headlight Mental Healthcare, LLC<br>
           555 SE MLK Blvd, Unit 105<br>
           Portland, OR 97214
         </p>
         <a href="tel:+15415811080">541-581-1080</a>
-        <span style="display:block;font-size:var(--text-xs);color:rgba(255,255,255,.4)">Fax: 541-588-6525</span>
+        <span style="display:block;font-size:var(--text-xs);color:rgba(255,255,255,.75)">Fax: 541-588-6525</span>
         <a href="mailto:welcome@headlightmentalhealthcare.com">welcome@headlightmentalhealthcare.com</a>
-        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.4);margin-top:var(--space-4)">
+        <p style="font-size:var(--text-xs);color:rgba(255,255,255,.75);margin-top:var(--space-4)">
           <a href="${baseUrl}contact/">Book an Appointment</a><br>
           Telehealth Available
         </p>
@@ -138,7 +136,6 @@ export function mountShell() {
   if (footerSlot) footerSlot.outerHTML = siteFooter;
   initThemeToggle();
   initWaterBannerCanvas();
-  initCharmbot();
 }
 
 function getStoredTheme() {

@@ -231,7 +231,7 @@ html[data-theme="dark"] .site-theme-toggle__icon--moon { display: block; }
   font-size: var(--text-xs);
   text-transform: uppercase;
   letter-spacing: .1em;
-  color: rgba(255,255,255,.45);
+  color: rgba(255,255,255,.75);
   margin-bottom: var(--space-3);
 }
 .site-footer a {
@@ -253,7 +253,7 @@ html[data-theme="dark"] .site-theme-toggle__icon--moon { display: block; }
   flex-wrap: wrap;
   gap: var(--space-4);
   font-size: var(--text-xs);
-  color: rgba(255,255,255,.4);
+  color: rgba(255,255,255,.75);
 }
 .site-footer__meta {
   display: grid;
@@ -263,7 +263,7 @@ html[data-theme="dark"] .site-theme-toggle__icon--moon { display: block; }
 .site-footer__sms {
   margin: 0;
   line-height: var(--leading-relaxed);
-  color: rgba(255,255,255,.45);
+  color: rgba(255,255,255,.75);
 }
 .site-footer__sms a {
   display: inline;
@@ -273,7 +273,7 @@ html[data-theme="dark"] .site-theme-toggle__icon--moon { display: block; }
 .site-footer__disclaimer {
   font-size: var(--text-xs);
   line-height: var(--leading-relaxed);
-  color: rgba(255,255,255,.4);
+  color: rgba(255,255,255,.75);
   max-width: 600px;
 }
 
