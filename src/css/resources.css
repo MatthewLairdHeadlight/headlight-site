@@ -340,13 +340,13 @@ html[data-theme="dark"] .article-prose h2 {
   color: var(--color-white);
 }
 
-.article-cta__heading {
+.article-prose .article-cta__heading {
   font-size: var(--text-2xl);
   margin-bottom: var(--space-3);
   color: var(--color-white);
 }
 
-.article-cta__body {
+.article-prose .article-cta__body {
   font-size: var(--text-base);
   color: rgba(255, 255, 255, .8);
   line-height: var(--leading-relaxed);
@@ -356,6 +356,13 @@ html[data-theme="dark"] .article-prose h2 {
 }
 
 .article-cta__body + .btn { display: inline-flex; }
+
+.article-prose .article-cta .btn--primary,
+.article-prose .article-cta .btn--primary:hover,
+.article-prose .article-cta .btn--primary:focus-visible {
+  color: var(--color-blue-900);
+  text-decoration: none;
+}
 
 .btn {
   display: inline-flex;
